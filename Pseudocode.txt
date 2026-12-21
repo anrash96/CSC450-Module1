@@ -1,0 +1,37 @@
+//============================================================================
+// Name        : PersonalInfo.txt
+// Author      : Anita Rashidian
+// Description : CSC 450 Mod 1 - Display info for a fictional person
+//============================================================================
+
+PSEUDOCODE
+
+==== PERSONAL DETAILS ===
+START
+    SET firstName to "Eric"
+    SET lastName to "Cartman"
+    SET streetAddress to "28201 E. Bonanza St."
+    SET city to "Southpark"
+    SET zipCode to "02345"
+    DISPLAY "First Name: " + firstName
+    DISPLAY "Last Name: " + lastName
+    DISPLAY "Street Address: " + streetAddress
+    DISPLAY "City: " + city
+    DISPLAY "Zip Code: " + zipCode
+END
+
+=== CT1_mod1-1 ===
+START
+    DISPLAY "Welcome to this C++ Program"
+    DISPLAY "I have corrected all errors for this program."
+    RETURN 0
+END
+
+=== CT1_mod1-2 ===
+START
+    SET myMoney to 1000.50
+    DISPLAY "Please be sure to correct all syntax errors in this program"
+    DISPLAY "I have corrected all errors for this program."
+    DISPLAY "The total amount of money available is = " + myMoney (2 decimal places)
+    RETURN 0
+END
